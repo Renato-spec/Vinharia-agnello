@@ -49,7 +49,7 @@ O site é composto pelas seguintes páginas:
 
 ## 🌐 Acesso ao Site
 
-🔗 https://enzo-franco.github.io/vinharia-agnello/
+🔗 https://github.com/Renato-spec/Vinharia-agnello.git
 
 ---
 

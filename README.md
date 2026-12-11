@@ -49,7 +49,7 @@ O site é composto pelas seguintes páginas:
 
 ## 🌐 Acesso ao Site
 
-🔗 https://github.com/Renato-spec/Vinharia-agnello.git
+🔗 https://renato-spec.github.io/Vinharia-agnello/
 
 ---
 
